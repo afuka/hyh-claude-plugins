@@ -46,9 +46,9 @@ cp -r hyhflow ~/.claude/plugins/
 
 将任务拆解为 TDD 三阶段（RED → GREEN → REFACTOR）。
 
-### 4. 提案校验阶段
+### 4. 方案评审阶段
 
-``````bash
+```bash
 /hyhflow:review-propose
 ```
 
@@ -107,8 +107,8 @@ cp -r hyhflow ~/.claude/plugins/
 ## 依赖
 
 - gitnexus-cli
+- openspec
 - superpowers
-- codex
 
 ## License
 
