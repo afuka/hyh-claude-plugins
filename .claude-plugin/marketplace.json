@@ -1,0 +1,24 @@
+{
+  "name": "hyh-claude-plugins",
+  "version": "0.0.1",
+  "metadata": {
+    "description": "Community-maintained Claude Code plugin marketplace",
+    "documentation": "https://github.com/afuka/hyh-claude-plugins",
+    "pluginRoot": "./plugins"
+  },
+  "owner": {
+    "name": "Claude Code Community",
+    "email": "yaohui_huang@aliyun.com",
+    "url": "https://github.com/afuka/hyh-claude-plugins"
+  },
+  "plugins": [
+    {
+      "name": "hyhflow",
+      "source": "./plugins/hyhflow",
+      "version": "0.0.1",
+      "description": "Deployment automation tools for common platforms",
+      "keywords": ["deployment"],
+      "category": "devops"
+    }
+  ]
+}
